@@ -1,1 +1,1 @@
-A wiki to keep assorted ideas about the game, while waiting to implement them, or for additional color beyond what can be conveyed through the game itself.
+The Merc wiki keeps assorted ideas about the game, either to record them before starting on implementation, or for additional color beyond what can be conveyed through the game itself.
