@@ -77,3 +77,30 @@
 > 1 Gigacycle (1000 Megacycles) ≈ 114.15 Earth years
 > 
 > This system provides a stable, universe-wide reference point that's both scientifically plausible and practical for the game's timekeeping needs. It's fast enough to be noticeable in gameplay but also allows for long-term time tracking for story and mission purposes.
+
+---
+
+> Let's create a more realistic scenario that still ties into Earth-based time for familiarity.
+> 
+> Pulsars typically have rotation periods ranging from milliseconds to seconds. For our purposes, let's choose a millisecond pulsar, as they are among the most stable rotators known.
+> 
+> Here's a more realistic proposal:
+> 
+> 1. The "Beacon Pulsar" has a rotation period of 1.337 milliseconds.
+> 2. We define 1 Cycle as exactly 2,686,610 rotations of the Beacon Pulsar.
+> 
+> This results in:
+> 1 Cycle = 2,686,610 * 1.337 ms = 3,592 seconds ≈ 59 minutes 52 seconds
+> 
+> This is very close to an Earth hour, but not exactly matching it. This slight difference could be an interesting plot point or gameplay mechanic, as it would cause a gradual drift between GST and Earth time over long periods.
+> 
+> So our GST system would look like this:
+> 
+> - 1 Cycle ≈ 59 minutes 52 seconds (Earth time)
+> - 1 Megacycle (1000 Cycles) ≈ 41.59 Earth days
+> - 1 Gigacycle (1000 Megacycles) ≈ 113.95 Earth years
+> 
+> This system:
+> 1. Uses a realistic pulsar rotation period
+> 2. Closely approximates Earth time units, making it intuitive for players
+> 3. Introduces a small discrepancy that could be used for storytelling or gameplay mechanics
