@@ -1,0 +1,1 @@
+A wiki to keep assorted ideas about the game, while waiting to implement them, or for additional color beyond what can be conveyed through the game itself.
