@@ -61,3 +61,19 @@
 > This script creates a basic GST system that progresses with real time. You could attach this script to a node in your main game scene to keep track of time globally.
 > 
 > To make it more integrated with the game's systems, you could expand this to include functions for calculating time differences, setting mission deadlines, or even affecting gameplay elements based on the current GST.
+
+---
+
+> Instead of the galactic core rotation, we could use a specific pulsar as our reference point. Pulsars are rapidly rotating neutron stars that emit regular pulses of radiation. They're known for their extremely precise and stable rotation periods, making them excellent cosmic clocks.
+> For our fictional GST system, we could say that the major spacefaring civilizations chose a particular pulsar visible throughout the inhabited parts of the galaxy. Let's call it the "Beacon Pulsar." We could define that:
+> 
+> The Beacon Pulsar has a rotation period of exactly 1 second (in Earth time).
+> 3600 rotations of the Beacon Pulsar define 1 Cycle in our GST system.
+> 
+> This means:
+> 
+> 1 Cycle ≈ 1 Earth hour
+> 1 Megacycle (1000 Cycles) ≈ 41.67 Earth days
+> 1 Gigacycle (1000 Megacycles) ≈ 114.15 Earth years
+> 
+> This system provides a stable, universe-wide reference point that's both scientifically plausible and practical for the game's timekeeping needs. It's fast enough to be noticeable in gameplay but also allows for long-term time tracking for story and mission purposes.
